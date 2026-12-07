@@ -2,7 +2,7 @@
 
 Play in the browser: https://rextherunt77.github.io/byltsi96-play/
 
-Summer 1996, Siilinjärvi. This repo holds only the playable one-file build (version 0.9.66).
+Summer 1996, Siilinjärvi. This repo holds only the playable one-file build (version 0.9.67).
 
 Map data © OpenStreetMap contributors (ODbL). Ground heights © Maanmittauslaitos (National Land Survey of Finland), elevation model 2 m, CC BY 4.0.
 
